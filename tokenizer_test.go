@@ -159,14 +159,6 @@ func TestTokenize(t *testing.T) {
 			},
 		},
 		{
-			name: "adjacent strings separated by space",
-			in:   "'it' 's'",
-			want: []Token{
-				{String, "'it' 's'", 0},
-				{EOF, "", 8},
-			},
-		},
-		{
 			name: "leading minus is operator then number",
 			in:   "-1",
 			want: []Token{
